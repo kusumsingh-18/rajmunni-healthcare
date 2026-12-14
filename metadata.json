@@ -1,0 +1,6 @@
+{
+  "name": "Rajmunni Healthcare – Multispeciality Physiotherapy & Naturopathy Hospital",
+  "description": "Multispeciality Physiotherapy & Naturopathy Hospital in Matigara, Darjeeling, West Bengal. Expert rehabilitation, chiropractic, cupping, yoga, and Ayurvedic wellness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
